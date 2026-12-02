@@ -1,0 +1,176 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #2a0811 0%, #0a0a0c 55%, #050507 100%);
+    color: #f5f5f7;
+    display: flex;
+    justify-content: center;
+    padding: 45px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Cabeçalho e Foto */
+.perfil {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.avatar {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border: 3px solid #9b1b30;
+    box-shadow: 0 0 20px rgba(155, 27, 48, 0.5);
+    background-color: #16161a;
+    margin-bottom: 16px;
+    object-fit: cover;
+}
+
+.perfil h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.bio-curta {
+    color: #b8b8c2;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Botões */
+.links-lista {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 15px 20px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    border-radius: 12px;
+    background-color: #721121;
+    color: #FFFFFF;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    background-color: #9b1b30;
+    box-shadow: 0 0 14px rgba(201, 36, 64, 0.4);
+}
+
+/* Card "Sobre Mim" */
+.sobre-card {
+    width: 100%;
+    background-color: #121216;
+    border: 1px solid #4a101b;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.sobre-card h2 {
+    color: #d93854;
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.sobre-card p {
+    color: #d4d4dc;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.voltar-topo {
+    display: inline-block;
+    margin-top: 6px;
+    color: #d93854;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.voltar-topo:hover {
+    text-decoration: underline;
+}
+
+/* Cards da página de Projetos */
+.projetos-grid {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.card-projeto {
+    background-color: #121216;
+    border: 1px solid #4a101b;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: left;
+}
+
+.card-projeto h3 {
+    color: #d93854;
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.card-projeto p {
+    color: #d4d4dc;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.link {
+    display: inline-block; 
+    margin-top: 16px;     
+    padding: 8px 14px;    
+    background-color: #8c1629;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.link:hover {
+    background-color: #b31d35;
+    transform: translateY(-2px);
+}
+
+/* Rodapé */
+footer {
+    color: #6e6e7a;
+    font-size: 13px;
+    text-align: center;
+}
